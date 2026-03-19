@@ -1,0 +1,8 @@
+{
+  "name": "multisig-governance-executor",
+  "version": "1.0.0",
+  "description": "Lightweight Multi-Signature Wallet for Governance",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
